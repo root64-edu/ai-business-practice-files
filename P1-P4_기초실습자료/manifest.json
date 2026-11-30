@@ -1,13 +1,13 @@
 [
   {
     "path": "completed/P1-P4_Google시트_실행결과.xlsx",
-    "bytes": 210871,
-    "sha256": "b5c1879439470b8fc7cc4613f7c04111fc91e1cd97617d02df1774d600df384e"
+    "bytes": 212599,
+    "sha256": "09b796554151e6d309953559b6459a56dbb953e0792c5323bce7401a22cdcb00"
   },
   {
     "path": "completed/P1-P4_실습예제_수식포함.xlsx",
-    "bytes": 184106,
-    "sha256": "2ced98b60987a9d2f71ea4d37dc88cc1d721077b0fe2d45c8ad859a313b0a58c"
+    "bytes": 185077,
+    "sha256": "8dbac5c2137b055cb5415a434aac2a511e3a0d20c12fbd8114bd28d17472a5a5"
   },
   {
     "path": "completed/P2_AppsScript_실행결과.xlsx",
@@ -61,43 +61,43 @@
   },
   {
     "path": "completed/p3_evaluation_results.csv",
-    "bytes": 26265,
-    "sha256": "724f21755f6cae6360fd935987c141ee162f2698877b53051fbc8d7f9b1aaae6"
+    "bytes": 26574,
+    "sha256": "09c5162dd84e0be7aecfe805255720ff225d9d274989ec479d006d9c140a90c1"
   },
   {
     "path": "completed/p3_챗봇_직접참조_지침.txt",
-    "bytes": 5430,
-    "sha256": "e94be87a86fe53920f0e844096d3f029148b91f030e2ce03a2d980f5f6bf95e6"
+    "bytes": 5748,
+    "sha256": "b96ce0beeadd800caad76c296417eb93a157d08bbdb98fcfb642638ba4a5c571"
   },
   {
     "path": "completed/p3_평가_보고서.md",
-    "bytes": 2404,
-    "sha256": "a04daa2832df7c1d2d6644b4862680f1bd640a5d1ccc224214b44b04ebd82e1f"
+    "bytes": 3753,
+    "sha256": "bdfaf9004f5ac17fb26b8d76f2a5c748010db453070d6957df16dd981b5bfe0e"
   },
   {
     "path": "completed/p4_checklist_results.csv",
     "bytes": 4377,
-    "sha256": "0ae25bdadd0734825ce6886c43ee5de8ec3cbe98ca000a84876755d2e82ac2b4"
+    "sha256": "9a5264910d6d74300ceb0c4a91a12fe681289aa3476b68b455096800fe3f4a9d"
   },
   {
     "path": "completed/p4_verified_english.md",
-    "bytes": 4862,
-    "sha256": "33ddb53a8e005c57e84630187f485d4b0748c08b6b31b6bfa13884dbdb2d8e94"
+    "bytes": 5529,
+    "sha256": "1163cbd1a89055c3cb9a106d235e5570e93e1f4972a1406ebeb17d845e8c49de"
   },
   {
     "path": "completed/p4_개선검증_보고서.md",
     "bytes": 1454,
-    "sha256": "678b58c78f8cf95254d1f6a7752cde95d0a47d96bf58349ada65ecca6b95dbda"
+    "sha256": "cc3e8dd939e647f81a9f19293ff68ecc34f45e2341747535b15a804785bf4ba1"
   },
   {
     "path": "completed/p4_검수완료_상품페이지.md",
-    "bytes": 4984,
-    "sha256": "14dcd03b9c7e48fa616e76af874d0a1db6585f0756ba576abe7df91680a7f6e5"
+    "bytes": 5689,
+    "sha256": "790b3ea07e49646b4c44e144a28598043b45c36aa271cd4e96619197ea7bb437"
   },
   {
     "path": "completed/workbook_payload.json",
-    "bytes": 141987,
-    "sha256": "373c84865d04fd523f3b396db1a37ab37afbedf63a3e94e5e6c1dd299796b35f"
+    "bytes": 142149,
+    "sha256": "9aef4e0ab7794874aa2a574f2e17fd23c3080babdefa46794ae55951f80be3f8"
   },
   {
     "path": "data/p1_products.csv",
@@ -118,6 +118,61 @@
     "path": "data/p2_answer_key.csv",
     "bytes": 4030,
     "sha256": "668cacc48a06abd7f14886e2ee43dd596f5bf9891edefd5e501fd0929976b3b1"
+  },
+  {
+    "path": "data/p2_docs_01.txt",
+    "bytes": 230,
+    "sha256": "d3aab6939b232a132a4c70f2c55dcf538cede9a392b20fc51c2419d9a2003c14"
+  },
+  {
+    "path": "data/p2_docs_02.txt",
+    "bytes": 385,
+    "sha256": "7c2d56c43e4364089505ec5fead245bac38cdd560c10846cf10f588f51e92638"
+  },
+  {
+    "path": "data/p2_docs_03.txt",
+    "bytes": 410,
+    "sha256": "18c293a7764a1fd55d84ee413ab366b50d8e2675e5c5d8555bf6bd4960fff807"
+  },
+  {
+    "path": "data/p2_docs_04.txt",
+    "bytes": 193,
+    "sha256": "d678a2d1f5a9aa911424d8f8e62d89f640d92377ee953dd65c9d523d412d755b"
+  },
+  {
+    "path": "data/p2_docs_05.txt",
+    "bytes": 358,
+    "sha256": "08c96378854b475ccb2b8f214da18f1fe3217f564398732ed3194e26f688c550"
+  },
+  {
+    "path": "data/p2_docs_06.txt",
+    "bytes": 378,
+    "sha256": "9feda8f48a4245e9bd5edb42b3184f3106f3832d5cfe2b6dcb30c968465ef8c7"
+  },
+  {
+    "path": "data/p2_docs_07.txt",
+    "bytes": 176,
+    "sha256": "e8c105be5bf2994ec3225d3cae932ebfa9d59e71ac415255bb06afa76340bd5a"
+  },
+  {
+    "path": "data/p2_docs_08.txt",
+    "bytes": 348,
+    "sha256": "85fedc7d75319d99a80b199e036d430ebcd1b22cc7a55cf7eeb1e6f3d69fd5dd"
+  },
+  {
+    "path": "data/p2_docs_09.txt",
+    "bytes": 360,
+    "sha256": "888dbae0631c0700183d436e1b05ba639a912b23990a1441c498f425f46fc460"
+  },
+  {
+    "path": "data/p2_docs_10.txt",
+    "bytes": 215,
+    "sha256": "62f181f962af273c9f78addf892f3434fd030eca08240f7f854008293e21d88e"
+  },
+  {
+    "path": "data/p2_docs_answer.csv",
+    "bytes": 1016,
+    "sha256": "39d534e621caf4dcee21559206b82722e8a8b3c2e3359d8f37aed9b7a79045ac"
   },
   {
     "path": "data/p2_receipt_manifest.csv",
@@ -230,14 +285,19 @@
     "sha256": "b46c1025039eb221bbf1265bc9b1614d42c0d372ccb6817234bd4f9c7345ba7e"
   },
   {
+    "path": "data/p3_canvas_request.txt",
+    "bytes": 2195,
+    "sha256": "c6229c35b9b2f389e4d6de761597257e4a2ee19935d0ec06f0baefaf9ad562b9"
+  },
+  {
     "path": "data/p3_eval_30.csv",
-    "bytes": 6764,
-    "sha256": "fe5e3bb38665ea2bf9730ed4fa81e497f24e351fb2ca4611b3b2e75c4981bed7"
+    "bytes": 7056,
+    "sha256": "be36e52b19ff313184bff31624653aff3035b75dc3b889ccda08f1173c80285b"
   },
   {
     "path": "data/p3_faq_20.md",
-    "bytes": 4231,
-    "sha256": "97be4bac68596d6a603fdfce4d79583b66aab2a72235c172eeec3918d23dd076"
+    "bytes": 4549,
+    "sha256": "6c668eb0b5f41dd996885257ea4a3800e6b04771744077f6aa64c25fcfe1e749"
   },
   {
     "path": "data/p3_inquiries_40.csv",
@@ -262,7 +322,7 @@
   {
     "path": "data/p4_page_checklist.csv",
     "bytes": 1381,
-    "sha256": "c0a88ca3a7d17ad76d7b026c9dce4a2970b7282591bd13917236cee972615a20"
+    "sha256": "d9f7c358ecea51aa14386e7b3c68db3dd8715807bcff1fb68f7b59c41a3a6739"
   },
   {
     "path": "data/p4_products_3.md",
@@ -278,10 +338,5 @@
     "path": "data/p4_reviews_60.csv",
     "bytes": 5284,
     "sha256": "44a9ea6b2ea90428ef9027a6bbea888d0a71c98c9d37d3ed86f96f16ae81b946"
-  },
-  {
-    "path": "data/p3_canvas_request.txt",
-    "bytes": 2195,
-    "sha256": "c6229c35b9b2f389e4d6de761597257e4a2ee19935d0ec06f0baefaf9ad562b9"
   }
 ]

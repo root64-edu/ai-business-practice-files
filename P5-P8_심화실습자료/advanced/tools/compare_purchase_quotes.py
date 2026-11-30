@@ -1,7 +1,7 @@
 """Fictional quote sensitivity exercise; not a forecast or accounting closing."""
 from decimal import Decimal as D, ROUND_HALF_UP
 from pathlib import Path
-import json,argparse,itertools
+import json,argparse,itertools,re
 ROOT=Path(__file__).resolve().parents[1]
 def won(value):return D(value).quantize(D('1'),rounding=ROUND_HALF_UP)
 def compare(data):
@@ -23,7 +23,10 @@ def compare(data):
    inventory_value=str(cost-cogs),gross_profit=str(revenue-cogs),shipping=str(shipping),
    contribution=str(contribution),exercise_result=str(result),receivables=str(revenue-received),
    cash_change=str(cash),ending_cash=str(D(data['opening_cash_krw'])+cash)))
- return {'assumptions':data['assumptions'],'results':rows}
+ pct=D(data['collection_ratio'])*100;pct=pct.quantize(D('1')) if pct==pct.to_integral() else pct.normalize()
+ rule=f'매출의{pct}% 수취,{D(100)-pct}% 채권 유지'
+ assumptions=[re.sub(r'매출의\s*[\d.]+%\s*수취,\s*[\d.]+%\s*채권 유지',rule,a) for a in data['assumptions']]
+ return {'assumptions':assumptions,'results':rows}
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--input',type=Path,default=ROOT/'exercises/P6_견적비교_입력.json');p.add_argument('--out',type=Path,required=True);a=p.parse_args()
  if a.out.exists():raise SystemExit('출력 파일이 이미 있습니다.')

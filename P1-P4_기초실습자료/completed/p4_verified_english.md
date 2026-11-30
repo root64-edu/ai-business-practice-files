@@ -10,7 +10,7 @@ Includes one each of chocolate chip, hazelnut, cranberry, vanilla, and green tea
 
 Ingredients: wheat flour, butter, sugar, eggs, milk, chocolate, hazelnuts, cranberries, vanilla, green tea. Contains wheat, milk, eggs, and hazelnuts. Does not guarantee almond-free or cross-contact safety.
 
-The virtual educational setting shelf life is 7 days from the manufacturing date. This is not an actual shelf life test result for commercial sale. Store sealed in a cool, dry place. Check allergy information before opening the package.
+The virtual educational setting use-by date is 7 days from the manufacturing date. This is not an actual shelf-life test result for commercial sale. Store sealed in a cool, dry place. Check allergy information before opening the package.
 
 Manufactured one day before shipping at a virtual school practice room; the origin of raw materials requires confirmation. Each cookie is individually packaged and placed in a paper box. No separate gift-wrapping service.
 
@@ -20,7 +20,7 @@ Review summary (20 virtual reviews, categorized by humans): price positive 2; ot
 
 Product photos: Not provided. Illustrations do not replace actual photos.
 
-Shipping: Ships within 2–3 business days after order confirmation; general areas take 1–2 days after shipping; mountainous and island areas may take an additional 1–2 days. Free shipping for orders of KRW 5,000 or more; a KRW 2,500 shipping fee applies to orders under KRW 5,000. Exchanges and returns: Apply within 7 days of receipt for unused products via private inquiry board. Round-trip shipping costs for simple change of mind borne by customers. Defect judgments and approval reviewed by staff. Refunds processed to original payment method within 3–5 business days after return confirmation.
+Shipping: Ships within 2–3 business days after order confirmation; general areas take 1–2 days after shipping; mountainous and island areas may take an additional 1–2 days. Free shipping for orders of KRW 5,000 or more; a KRW 2,500 shipping fee applies to orders under KRW 5,000. Exchanges and returns: Apply within 7 days of receipt for unused products via private inquiry board. Round-trip shipping costs for simple change of mind borne by customers. Defective products or products that differ from their description may be returned within 3 months of receipt or within 30 days of when the issue was or could have been noticed, with shipping costs paid by the seller. Defect judgments and approval reviewed by staff. Refunds processed to original payment method within 3 business days after the returned product arrives.
 
 ## Starlight Notebook Set
 
@@ -40,7 +40,7 @@ Review summary (20 virtual reviews, categorized by humans): price positive 2; ot
 
 Product photos: Not provided. Illustrations do not replace actual photos.
 
-Shipping: Ships within 2–3 business days after order confirmation; general areas take 1–2 days after shipping; mountainous and island areas may take an additional 1–2 days. Free shipping for orders of KRW 5,000 or more; a KRW 2,500 shipping fee applies to orders under KRW 5,000. Exchanges and returns: Apply within 7 days of receipt for unused products via private inquiry board. Round-trip shipping costs for simple change of mind borne by customers. Defect judgments and approval reviewed by staff. Refunds processed to original payment method within 3–5 business days after return confirmation.
+Shipping: Ships within 2–3 business days after order confirmation; general areas take 1–2 days after shipping; mountainous and island areas may take an additional 1–2 days. Free shipping for orders of KRW 5,000 or more; a KRW 2,500 shipping fee applies to orders under KRW 5,000. Exchanges and returns: Apply within 7 days of receipt for unused products via private inquiry board. Round-trip shipping costs for simple change of mind borne by customers. Defective products or products that differ from their description may be returned within 3 months of receipt or within 30 days of when the issue was or could have been noticed, with shipping costs paid by the seller. Defect judgments and approval reviewed by staff. Refunds processed to original payment method within 3 business days after the returned product arrives.
 
 ## School Photo Cards
 
@@ -60,4 +60,4 @@ Review summary (20 virtual reviews, categorized by humans): price positive 2; ot
 
 Product photos: Not provided. Illustrations do not replace actual photos.
 
-Shipping: Ships within 2–3 business days after order confirmation; general areas take 1–2 days after shipping; mountainous and island areas may take an additional 1–2 days. Free shipping for orders of KRW 5,000 or more; a KRW 2,500 shipping fee applies to orders under KRW 5,000. Exchanges and returns: Apply within 7 days of receipt for unused products via private inquiry board. Round-trip shipping costs for simple change of mind borne by customers. Defect judgments and approval reviewed by staff. Refunds processed to original payment method within 3–5 business days after return confirmation.
+Shipping: Ships within 2–3 business days after order confirmation; general areas take 1–2 days after shipping; mountainous and island areas may take an additional 1–2 days. Free shipping for orders of KRW 5,000 or more; a KRW 2,500 shipping fee applies to orders under KRW 5,000. Exchanges and returns: Apply within 7 days of receipt for unused products via private inquiry board. Round-trip shipping costs for simple change of mind borne by customers. Defective products or products that differ from their description may be returned within 3 months of receipt or within 30 days of when the issue was or could have been noticed, with shipping costs paid by the seller. Defect judgments and approval reviewed by staff. Refunds processed to original payment method within 3 business days after the returned product arrives.
