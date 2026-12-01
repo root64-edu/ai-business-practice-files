@@ -41,16 +41,7 @@ def request_spec(a):
             endpoint = 'detailIntro2'
         return ('https://apis.data.go.kr/B551011/KorService2/'+endpoint,
                 params, 'KNTO_API_KEY', 'serviceKey')
-    if a.service == 'local':
-        return ('https://dapi.kakao.com/v2/local/search/keyword.json',
-                {'query': a.query, 'size': '5', 'page': str(a.page)}, 'KAKAO_REST_API_KEY', None)
-    for value in (a.origin, a.destination):
-        pair = [float(x) for x in value.split(',')]
-        if len(pair) != 2 or not -180 <= pair[0] <= 180 or not -90 <= pair[1] <= 90:
-            raise ValueError('좌표는 경도,위도 순서입니다.')
-    return ('https://apis-navi.kakaomobility.com/v1/directions',
-            {'origin': a.origin, 'destination': a.destination, 'priority': 'RECOMMEND',
-             'alternatives': 'false', 'road_details': 'true'}, 'KAKAO_REST_API_KEY', None)
+    raise ValueError('지원하지 않는 서비스입니다.')
 
 
 def fetch(spec, keys):
@@ -60,10 +51,7 @@ def fetch(spec, keys):
         raise ValueError(key_name+' 설정이 필요합니다.')
     params = dict(safe_params)
     headers = {'User-Agent': 'VocationalTextbook-Learning/1.0'}
-    if key_param:
-        params[key_param] = urllib.parse.unquote(key)
-    else:
-        headers['Authorization'] = 'KakaoAK '+key
+    params[key_param] = urllib.parse.unquote(key)
     record = {'source': url, 'parameters': safe_params,
               'retrieved_at': datetime.datetime.now(datetime.timezone.utc).isoformat()}
     try:
@@ -76,7 +64,7 @@ def fetch(spec, keys):
         record['error'] = type(error).__name__
     # Redact even if an upstream service unexpectedly echoes a credential.
     serialized = json.dumps(record, ensure_ascii=False, indent=2)
-    for name in ('EXIM_API_KEY', 'OPENDART_API_KEY', 'KNTO_API_KEY', 'KAKAO_REST_API_KEY'):
+    for name in ('EXIM_API_KEY', 'OPENDART_API_KEY', 'KNTO_API_KEY'):
         value = keys.get(name, '')
         if value:
             for representation in (value, urllib.parse.unquote(value), urllib.parse.quote(value)):
@@ -91,10 +79,9 @@ def parser():
     sub = root.add_subparsers(dest='service', required=True)
     sub.add_parser('fx').add_argument('--date', required=True)
     dart = sub.add_parser('dart'); dart.add_argument('--corp', required=True); dart.add_argument('--year', required=True)
-    for name in ('local', 'tour-search'):
+    for name in ('tour-search',):
         part = sub.add_parser(name); part.add_argument('--query', required=True); part.add_argument('--page', type=int, default=1)
     detail = sub.add_parser('tour-detail'); detail.add_argument('--content-id', required=True); detail.add_argument('--content-type', required=True)
-    route = sub.add_parser('route'); route.add_argument('--origin', required=True); route.add_argument('--destination', required=True)
     return root
 
 

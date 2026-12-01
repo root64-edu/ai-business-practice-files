@@ -9,12 +9,13 @@
    P8은 도구 요청 파일(--action)이 필요합니다. 두 차례 반복할 때 results/P8_행동1.json으로
    results/P8_관찰1.json을, results/P8_행동2.json으로 results/P8_관찰2.json을 만듭니다.
    자세한 명령과 파일 연결은 교재 부록 E를 따릅니다.
-5. 새 API 조회를 할 때만 .env.example을 .env로 복사해 해당 키를 넣습니다.
+5. 새 API 조회나 VWorld 지도 표시에는 .env.example을 .env로 복사해 해당 키를 넣습니다.
    값이 들어 있는 .env는 제출하지 않습니다. 키를 ChatGPT의 채팅·지침·소스에 넣지 않습니다.
-6. 지도는 KAKAO_JAVASCRIPT_KEY 설정 후 python tools/run_map.py로 실행합니다.
-   http://127.0.0.1:8080을 엽니다. REST 키와 JavaScript 키를 구분합니다.
-   키가 없으면 지도 서버가 실행되지 않습니다. completed/P8_지도와일정.json의
-   plans[].rows와 교재 13장의 B안 지도 그림으로 시간표를 대조합니다.
+6. 지도는 VWORLD_API_KEY 설정 후 python tools/run_map.py로 실행합니다.
+   VWorld 인증키의 서비스 URL을 http://127.0.0.1:8080에 맞추고 같은 주소를 엽니다.
+   한국관광공사 관광지 4곳의 대표점을 VWorld 배경지도에 표시합니다.
+   지도 타일은 배부하지 않으며, 키가 없으면 input/P8_관광지.json의 이름·주소·좌표를 대조합니다.
+   P8 도구는 inspect_place와 compare_places만 제공합니다. 길찾기·이동시간 계산 기능은 없습니다.
 
 폴더: input(기준 입력), completed(기준 결과), exercises(조건 변경과 풀이),
 workflows(계산·검색 코드와 ChatGPT 프로젝트 지침), tools(실행 도구), map(관광 지도),
@@ -32,8 +33,8 @@ P5_검토지침_v1.txt(10장 1판), P6_검토지침.txt, P7_검토지침.txt, P8
 P5 기본 검색은 문자 검색 코드입니다. P8은 AI가 낸 도구 요청 JSON을 사람이 실행 도구로
 실행하고 결과를 다음 메시지로 돌려주는 과정을 두 차례 반복합니다.
 
-자료 성격: 거래·계획·예약·비율 변화 사례는 가상입니다.
-환율·공시·관광·경로 응답은 저장된 조회 시점의 공개자료입니다.
+자료 성격: 거래·계획·비율 변화 사례는 가상입니다.
+환율·공시·관광 응답은 저장된 조회 시점의 공개자료입니다.
 법률 자료의 확인일은 각 조문의 verified_date에 있습니다. 근로기준법 제54조는 2026. 12. 10. 시행 본문입니다.
 새 질문은 국가법령정보센터의 현행 원문을 다시 확인합니다.
 공식 PDF 전문은 묶음에 넣지 않았습니다. 교재의 공식 게시물에서 원문을 확인합니다.
@@ -41,3 +42,11 @@ P5 기본 검색은 문자 검색 코드입니다. P8은 AI가 낸 도구 요청
 
 검토: 계산 결과는 풀이와 대조하고 AI 문장은 근거·숫자·보류 조건으로 검토합니다.
 새 조회나 AI 실행 결과는 시점과 조건에 따라 달라질 수 있습니다.
+
+P8 기본 실행:
+python tools/run_saved_case.py P8 --input input/P8_도구입력.json --action input/P8_장소확인.json --out results/P8_장소확인.json
+
+관광정보 출처: 한국관광공사 국문 관광정보 서비스_GW
+https://www.data.go.kr/data/15101578/openapi.do
+자료의 이름·주소·좌표는 TourAPI 검색 응답에서 콘텐츠 ID를 대조해 골랐으며 사진은 포함하지 않습니다.
+지도 배경: 국토교통부 VWorld https://www.vworld.kr/ (실행 중 API 연동, 원자료 미배부)

@@ -1,0 +1,64 @@
+{
+  "title": "경주 주요 관광지 위치 확인",
+  "source_url": "https://www.data.go.kr/data/15101578/openapi.do",
+  "source_license": "국문 관광정보 서비스_GW: 이용허락범위 제한 없음. 사진 미포함.",
+  "basemap": "국토교통부 VWorld (실행 중 API 연동, 지도 데이터 미배부)",
+  "places": [
+    {
+      "id": "C",
+      "name": "경주 첨성대",
+      "content_id": "126207",
+      "content_type_id": "12",
+      "address": "경상북도 경주시 첨성로 140-25",
+      "longitude": 129.2185345378,
+      "latitude": 35.8343303427,
+      "source": "한국관광공사 TourAPI",
+      "source_file": "P8_Tour_첨성대.json",
+      "retrieved_at": "2026-11-11T19:47:31.222161+00:00",
+      "coordinate_role": "관광지 대표점. 출입구·주차장 위치를 뜻하지 않음",
+      "visit_conditions": "방문일 운영시간·휴관·요금·접근성 별도 확인"
+    },
+    {
+      "id": "B",
+      "name": "경주 불국사 [유네스코 세계유산]",
+      "content_id": "126166",
+      "content_type_id": "12",
+      "address": "경상북도 경주시 불국로 385 (진현동)",
+      "longitude": 129.3317253913,
+      "latitude": 35.7923023161,
+      "source": "한국관광공사 TourAPI",
+      "source_file": "P8_Tour_불국사.json",
+      "retrieved_at": "2026-11-11T19:47:31.281983+00:00",
+      "coordinate_role": "관광지 대표점. 출입구·주차장 위치를 뜻하지 않음",
+      "visit_conditions": "방문일 운영시간·휴관·요금·접근성 별도 확인"
+    },
+    {
+      "id": "M",
+      "name": "국립경주박물관",
+      "content_id": "129778",
+      "content_type_id": "14",
+      "address": "경상북도 경주시 일정로 186",
+      "longitude": 129.2283703803,
+      "latitude": 35.8304796952,
+      "source": "한국관광공사 TourAPI",
+      "source_file": "P8_Tour_국립경주박물관.json",
+      "retrieved_at": "2026-11-11T19:47:31.451662+00:00",
+      "coordinate_role": "관광지 대표점. 출입구·주차장 위치를 뜻하지 않음",
+      "visit_conditions": "방문일 운영시간·휴관·요금·접근성 별도 확인"
+    },
+    {
+      "id": "D",
+      "name": "경주 동궁과 월지",
+      "content_id": "128526",
+      "content_type_id": "12",
+      "address": "경상북도 경주시 원화로 102",
+      "longitude": 129.2283447039,
+      "latitude": 35.83515821,
+      "source": "한국관광공사 TourAPI",
+      "source_file": "P8_Tour_동궁과 월지.json",
+      "retrieved_at": "2026-11-11T19:47:31.520355+00:00",
+      "coordinate_role": "관광지 대표점. 출입구·주차장 위치를 뜻하지 않음",
+      "visit_conditions": "방문일 운영시간·휴관·요금·접근성 별도 확인"
+    }
+  ]
+}

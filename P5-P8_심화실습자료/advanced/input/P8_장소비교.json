@@ -1,0 +1,9 @@
+{
+  "tool": "compare_places",
+  "arguments": {
+    "place_ids": [
+      "C",
+      "M"
+    ]
+  }
+}
