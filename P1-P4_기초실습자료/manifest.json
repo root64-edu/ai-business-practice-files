@@ -61,18 +61,13 @@
   },
   {
     "path": "completed/p3_evaluation_results.csv",
-    "bytes": 26574,
-    "sha256": "09c5162dd84e0be7aecfe805255720ff225d9d274989ec479d006d9c140a90c1"
-  },
-  {
-    "path": "completed/p3_챗봇_직접참조_지침.txt",
-    "bytes": 5748,
-    "sha256": "b96ce0beeadd800caad76c296417eb93a157d08bbdb98fcfb642638ba4a5c571"
+    "bytes": 30623,
+    "sha256": "42a4b9655dbdbe17afd1b58e17843ff6f65037e7ab09d56c01dc17f8c2c50653"
   },
   {
     "path": "completed/p3_평가_보고서.md",
-    "bytes": 3753,
-    "sha256": "bdfaf9004f5ac17fb26b8d76f2a5c748010db453070d6957df16dd981b5bfe0e"
+    "bytes": 5129,
+    "sha256": "4077a4947a175b087bcee060035804ddc0fead4416fb7e8d4c72a223f1ee2331"
   },
   {
     "path": "completed/p4_checklist_results.csv",
@@ -118,61 +113,6 @@
     "path": "data/p2_answer_key.csv",
     "bytes": 4030,
     "sha256": "668cacc48a06abd7f14886e2ee43dd596f5bf9891edefd5e501fd0929976b3b1"
-  },
-  {
-    "path": "data/p2_docs_01.txt",
-    "bytes": 230,
-    "sha256": "d3aab6939b232a132a4c70f2c55dcf538cede9a392b20fc51c2419d9a2003c14"
-  },
-  {
-    "path": "data/p2_docs_02.txt",
-    "bytes": 385,
-    "sha256": "7c2d56c43e4364089505ec5fead245bac38cdd560c10846cf10f588f51e92638"
-  },
-  {
-    "path": "data/p2_docs_03.txt",
-    "bytes": 410,
-    "sha256": "18c293a7764a1fd55d84ee413ab366b50d8e2675e5c5d8555bf6bd4960fff807"
-  },
-  {
-    "path": "data/p2_docs_04.txt",
-    "bytes": 193,
-    "sha256": "d678a2d1f5a9aa911424d8f8e62d89f640d92377ee953dd65c9d523d412d755b"
-  },
-  {
-    "path": "data/p2_docs_05.txt",
-    "bytes": 358,
-    "sha256": "08c96378854b475ccb2b8f214da18f1fe3217f564398732ed3194e26f688c550"
-  },
-  {
-    "path": "data/p2_docs_06.txt",
-    "bytes": 378,
-    "sha256": "9feda8f48a4245e9bd5edb42b3184f3106f3832d5cfe2b6dcb30c968465ef8c7"
-  },
-  {
-    "path": "data/p2_docs_07.txt",
-    "bytes": 176,
-    "sha256": "e8c105be5bf2994ec3225d3cae932ebfa9d59e71ac415255bb06afa76340bd5a"
-  },
-  {
-    "path": "data/p2_docs_08.txt",
-    "bytes": 348,
-    "sha256": "85fedc7d75319d99a80b199e036d430ebcd1b22cc7a55cf7eeb1e6f3d69fd5dd"
-  },
-  {
-    "path": "data/p2_docs_09.txt",
-    "bytes": 360,
-    "sha256": "888dbae0631c0700183d436e1b05ba639a912b23990a1441c498f425f46fc460"
-  },
-  {
-    "path": "data/p2_docs_10.txt",
-    "bytes": 215,
-    "sha256": "62f181f962af273c9f78addf892f3434fd030eca08240f7f854008293e21d88e"
-  },
-  {
-    "path": "data/p2_docs_answer.csv",
-    "bytes": 1016,
-    "sha256": "39d534e621caf4dcee21559206b82722e8a8b3c2e3359d8f37aed9b7a79045ac"
   },
   {
     "path": "data/p2_receipt_manifest.csv",
@@ -285,11 +225,6 @@
     "sha256": "b46c1025039eb221bbf1265bc9b1614d42c0d372ccb6817234bd4f9c7345ba7e"
   },
   {
-    "path": "data/p3_canvas_request.txt",
-    "bytes": 2195,
-    "sha256": "c6229c35b9b2f389e4d6de761597257e4a2ee19935d0ec06f0baefaf9ad562b9"
-  },
-  {
     "path": "data/p3_eval_30.csv",
     "bytes": 7056,
     "sha256": "be36e52b19ff313184bff31624653aff3035b75dc3b889ccda08f1173c80285b"
@@ -306,13 +241,13 @@
   },
   {
     "path": "data/p3_instructions_v1.txt",
-    "bytes": 930,
-    "sha256": "740c3317697e02e96277bb8e0acd4f9b97b1407940c43fa297093f51aa1cab29"
+    "bytes": 958,
+    "sha256": "271879a7283bf7225d1bc8c6cbd7c0d0c2261e29c2c489689d876430f0dbf6b6"
   },
   {
     "path": "data/p3_instructions_v2.txt",
-    "bytes": 1167,
-    "sha256": "e3646233e35e78346564a9ce8f2e599f1177d0d728670b09e46c949badf402bc"
+    "bytes": 1195,
+    "sha256": "e79af369000fb98273df0db9ffacc1e24f208a12fc88e1195980765ad0630f0d"
   },
   {
     "path": "data/p4_classification_rules.txt",
@@ -338,5 +273,60 @@
     "path": "data/p4_reviews_60.csv",
     "bytes": 5284,
     "sha256": "44a9ea6b2ea90428ef9027a6bbea888d0a71c98c9d37d3ed86f96f16ae81b946"
+  },
+  {
+    "path": "data/p2_docs_01.txt",
+    "bytes": 230,
+    "sha256": "d3aab6939b232a132a4c70f2c55dcf538cede9a392b20fc51c2419d9a2003c14"
+  },
+  {
+    "path": "data/p2_docs_02.txt",
+    "bytes": 385,
+    "sha256": "7c2d56c43e4364089505ec5fead245bac38cdd560c10846cf10f588f51e92638"
+  },
+  {
+    "path": "data/p2_docs_03.txt",
+    "bytes": 410,
+    "sha256": "18c293a7764a1fd55d84ee413ab366b50d8e2675e5c5d8555bf6bd4960fff807"
+  },
+  {
+    "path": "data/p2_docs_04.txt",
+    "bytes": 193,
+    "sha256": "d678a2d1f5a9aa911424d8f8e62d89f640d92377ee953dd65c9d523d412d755b"
+  },
+  {
+    "path": "data/p2_docs_05.txt",
+    "bytes": 358,
+    "sha256": "08c96378854b475ccb2b8f214da18f1fe3217f564398732ed3194e26f688c550"
+  },
+  {
+    "path": "data/p2_docs_06.txt",
+    "bytes": 378,
+    "sha256": "9feda8f48a4245e9bd5edb42b3184f3106f3832d5cfe2b6dcb30c968465ef8c7"
+  },
+  {
+    "path": "data/p2_docs_07.txt",
+    "bytes": 176,
+    "sha256": "e8c105be5bf2994ec3225d3cae932ebfa9d59e71ac415255bb06afa76340bd5a"
+  },
+  {
+    "path": "data/p2_docs_08.txt",
+    "bytes": 348,
+    "sha256": "85fedc7d75319d99a80b199e036d430ebcd1b22cc7a55cf7eeb1e6f3d69fd5dd"
+  },
+  {
+    "path": "data/p2_docs_09.txt",
+    "bytes": 360,
+    "sha256": "888dbae0631c0700183d436e1b05ba639a912b23990a1441c498f425f46fc460"
+  },
+  {
+    "path": "data/p2_docs_10.txt",
+    "bytes": 215,
+    "sha256": "62f181f962af273c9f78addf892f3434fd030eca08240f7f854008293e21d88e"
+  },
+  {
+    "path": "data/p2_docs_answer.csv",
+    "bytes": 1016,
+    "sha256": "39d534e621caf4dcee21559206b82722e8a8b3c2e3359d8f37aed9b7a79045ac"
   }
 ]

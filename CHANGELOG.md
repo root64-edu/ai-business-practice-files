@@ -2,6 +2,22 @@
 
 교재에 적힌 판 번호와 같은 릴리스를 내려받아 사용합니다. 자료를 고치면 새 판으로 올리고 이 파일에 바뀐 내용을 적습니다.
 
+## v1.2
+
+교재의 AI 실습 도구를 바꾼 판입니다. 프로젝트 3의 챗봇은 ChatGPT 프로젝트(지침과 소스 파일)로 만들고, 9장과 프로젝트 5~8은 계산·검색·도구 실행을 Python으로 하고 설명은 ChatGPT 프로젝트에서 받는 방식으로 바뀌었습니다.
+
+### 기초 실습 자료 (P1-P4)
+- `data/p3_instructions_v1.txt`, `data/p3_instructions_v2.txt`: 4행을 "프로젝트에 올린 FAQ 파일(p3_faq_20.md)을 참고해 답합니다."로 바꿨습니다.
+- `data/p3_canvas_request.txt`, `completed/p3_챗봇_직접참조_지침.txt`: 더 쓰지 않아 뺐습니다.
+- `completed/p3_evaluation_results.csv`, `completed/p3_평가_보고서.md`: ChatGPT 프로젝트에서 문항마다 새 채팅으로 60건을 다시 실행하고 채점한 결과로 바꿨습니다(v1 28/30, v2 29/30).
+- `실습자료_읽어주세요.txt`, `manifest.json`: 위 변경에 맞췄습니다.
+
+### 심화 실습 자료 (P5-P8)
+- `advanced/workflows/*.yml`, `*.ifpkg`: 더 쓰지 않아 뺐습니다.
+- `advanced/workflows/`: ChatGPT 프로젝트 지침 파일을 정리하고(`P5_검토지침.txt`, `P6_검토지침.txt`, `P7_검토지침.txt`, `P8_도구선택지침.txt`), `P5_검토지침_v1.txt`, `입문_계산설명_지침.txt`, `입문_예산설명_지침.txt`, `p5_retrieval_v1.py`를 넣었습니다.
+- `advanced/tools/run_intro.py`(9장 입문 계산·예산 검토 실행), `advanced/tools/check_p5_answer.py`(프로젝트 5 응답 점검)를 새로 넣었고, `run_saved_case.py`에 `--retrieval v1` 선택을 더했습니다.
+- `advanced/README.txt`, `advanced/completed/`의 완성 예시 4개: 새 실습 순서와 실행 결과에 맞게 고쳤습니다.
+
 ## v1.1
 
 교재 검수 의견을 반영해 자료를 고쳤습니다.

@@ -4,7 +4,7 @@
 
 ## 실습 자료 내려받기
 
-[릴리스 페이지](https://github.com/root64-edu/ai-business-practice-files/releases)에서 교재에 적힌 판(v1.1)을 열고, 실습할 범위에 맞는 압축 파일을 내려받으세요. 자료를 고치면 v1.2처럼 새 판으로 올리고, 바뀐 내용은 [CHANGELOG.md](CHANGELOG.md)에 적습니다.
+[릴리스 페이지](https://github.com/root64-edu/ai-business-practice-files/releases)에서 교재에 적힌 판(v1.2)을 열고, 실습할 범위에 맞는 압축 파일을 내려받으세요. 자료를 고치면 v1.3처럼 새 판으로 올리고, 바뀐 내용은 [CHANGELOG.md](CHANGELOG.md)에 적습니다.
 
 | 압축 파일 | 교재 범위 | 압축을 푼 뒤 먼저 읽을 파일 |
 |---|---|---|
@@ -18,7 +18,7 @@
 | 폴더 | 주요 내용 |
 |---|---|
 | `P1-P4_기초실습자료/` | `data`(입력 자료), `completed`(검증 결과와 완성 예제), `manifest.json`(파일 목록과 SHA-256 해시) |
-| `P5-P8_심화실습자료/advanced/` | `input`, `workflows`(Dify 파일과 코드), `completed`, `exercises`, `tools`, `map`, `prompts` |
+| `P5-P8_심화실습자료/advanced/` | `input`, `workflows`(계산·검색 코드와 ChatGPT 프로젝트 지침), `completed`, `exercises`, `tools`, `map`, `prompts` |
 
 ## 실습 시작하기
 
@@ -26,7 +26,7 @@
 2. 원본을 보관하고 사본에서 작업하세요.
 3. 교재의 해당 장을 따라 실습하세요. 파일 구성과 사용 방법은 부록 A(기초)와 부록 E(심화)에서도 확인할 수 있습니다.
 
-저장된 자료를 열어 보거나 로컬 도구로 계산하는 활동은 필요한 프로그램이 설치되어 있으면 인터넷 없이 진행할 수 있습니다. Google 시트·Dify·생성형 AI 서비스 이용, 새로운 API 조회와 온라인 지도 이용에는 인터넷 연결이 필요합니다.
+저장된 자료를 열어 보거나 로컬 도구로 계산하는 활동은 필요한 프로그램이 설치되어 있으면 인터넷 없이 진행할 수 있습니다. Google 시트·ChatGPT·생성형 AI 서비스 이용, 새로운 API 조회와 온라인 지도 이용에는 인터넷 연결이 필요합니다.
 
 ## 자료 사용 시 유의 사항
 
@@ -37,5 +37,5 @@
 
 ## 라이선스와 자료 출처
 
-- 작성자가 만든 실습 자료(가상 데이터, 안내 문서, 완성 예제)는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko), 코드(`.py`, `.gs`, `.yml`, `.ifpkg`, `.html`)는 MIT 라이선스입니다. 자세한 내용은 [LICENSE](LICENSE)를 확인하세요.
+- 작성자가 만든 실습 자료(가상 데이터, 안내 문서, 완성 예제)는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko), 코드(`.py`, `.gs`, `.html`)는 MIT 라이선스입니다. 자세한 내용은 [LICENSE](LICENSE)를 확인하세요.
 - 환율·공시·관광·경로 응답과 법령 조문 같은 외부 기관 자료에는 위 라이선스가 적용되지 않습니다. 기관별 출처와 이용 조건은 [자료출처.md](자료출처.md)에 있습니다.
