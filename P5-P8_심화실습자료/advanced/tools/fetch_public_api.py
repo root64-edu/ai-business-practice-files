@@ -22,7 +22,10 @@ def read_env(path):
 
 def request_spec(a):
     if a.service == 'fx':
-        datetime.datetime.strptime(a.date, '%Y%m%d')
+        try:
+            datetime.datetime.strptime(a.date, '%Y%m%d')
+        except ValueError as error:
+            raise ValueError(f'날짜는 20261111처럼 8자리 숫자로 입력합니다. ({error})') from None
         return ('https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON',
                 {'searchdate': a.date, 'data': 'AP01'}, 'EXIM_API_KEY', 'authkey')
     if a.service == 'dart':

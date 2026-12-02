@@ -1,13 +1,13 @@
 [
   {
     "path": "completed/P1-P4_Google시트_실행결과.xlsx",
-    "bytes": 212599,
-    "sha256": "09b796554151e6d309953559b6459a56dbb953e0792c5323bce7401a22cdcb00"
+    "bytes": 187520,
+    "sha256": "6f07a971821f8aa5759c776e2ef64939ecfd837e18a5ebfc3ae5e5e5afbb2eb7"
   },
   {
     "path": "completed/P1-P4_실습예제_수식포함.xlsx",
-    "bytes": 185077,
-    "sha256": "8dbac5c2137b055cb5415a434aac2a511e3a0d20c12fbd8114bd28d17472a5a5"
+    "bytes": 185249,
+    "sha256": "8137ebf208d1bdc27315b9b642d1b7861eb292c9132253ed80fe0debdde37213"
   },
   {
     "path": "completed/P2_AppsScript_실행결과.xlsx",
@@ -61,13 +61,13 @@
   },
   {
     "path": "completed/p3_evaluation_results.csv",
-    "bytes": 30623,
-    "sha256": "42a4b9655dbdbe17afd1b58e17843ff6f65037e7ab09d56c01dc17f8c2c50653"
+    "bytes": 30673,
+    "sha256": "fdd29d8ab06e8e32614fbb5d9fdb38f222b5572664b73cfea2f43efda7d6d842"
   },
   {
     "path": "completed/p3_평가_보고서.md",
-    "bytes": 5129,
-    "sha256": "4077a4947a175b087bcee060035804ddc0fead4416fb7e8d4c72a223f1ee2331"
+    "bytes": 5143,
+    "sha256": "618597c3825f02c06f9fc7acdcbd09a8b9070e25da0b0b0c72c232bb0b7406cb"
   },
   {
     "path": "completed/p4_checklist_results.csv",
@@ -81,8 +81,8 @@
   },
   {
     "path": "completed/p4_개선검증_보고서.md",
-    "bytes": 1454,
-    "sha256": "cc3e8dd939e647f81a9f19293ff68ecc34f45e2341747535b15a804785bf4ba1"
+    "bytes": 1464,
+    "sha256": "47cda316cd865d52124d7c9b8dd0edecd415d799fa2e53d2235f9d1aaf282397"
   },
   {
     "path": "completed/p4_검수완료_상품페이지.md",
@@ -91,8 +91,8 @@
   },
   {
     "path": "completed/workbook_payload.json",
-    "bytes": 142149,
-    "sha256": "9aef4e0ab7794874aa2a574f2e17fd23c3080babdefa46794ae55951f80be3f8"
+    "bytes": 142270,
+    "sha256": "1c36158a0169e808b183edb916ff8f7728262f4372abce03512cf331a6abe539"
   },
   {
     "path": "data/p1_products.csv",

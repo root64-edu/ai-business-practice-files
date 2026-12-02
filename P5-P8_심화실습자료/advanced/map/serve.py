@@ -25,5 +25,9 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == '__main__':
     if not os.environ.get('VWORLD_API_KEY'):
         raise SystemExit('VWORLD_API_KEY 설정이 필요합니다.')
+    try:
+        server = ThreadingHTTPServer(('127.0.0.1', 8080), Handler)
+    except OSError:
+        raise SystemExit('8080 포트를 이미 쓰고 있습니다. 먼저 켠 서버를 종료한 뒤 다시 실행합니다. (Address already in use)') from None
     print('관광지 지도: http://127.0.0.1:8080', flush=True)
-    ThreadingHTTPServer(('127.0.0.1', 8080), Handler).serve_forever()
+    server.serve_forever()

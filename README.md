@@ -4,11 +4,11 @@
 
 ## 실습 자료 내려받기
 
-[릴리스 페이지](https://github.com/root64-edu/ai-business-practice-files/releases)에서 교재에 적힌 판(v1.3)을 열고, 실습할 범위에 맞는 압축 파일을 내려받으세요. 자료를 고치면 v1.4처럼 새 판으로 올리고, 바뀐 내용은 [CHANGELOG.md](CHANGELOG.md)에 적습니다.
+[릴리스 페이지](https://github.com/root64-edu/ai-business-practice-files/releases)에서 교재에 적힌 판(v1.0)을 열고, 실습할 범위에 맞는 압축 파일을 내려받으세요. 자료를 고치면 v1.1처럼 새 판으로 올리고, 바뀐 내용은 [CHANGELOG.md](CHANGELOG.md)에 적습니다.
 
 | 압축 파일 | 교재 범위 | 압축을 푼 뒤 먼저 읽을 파일 |
 |---|---|---|
-| `P1-P4_basic_practice.zip` | 기초 프로젝트 1~4(3~6장) | `읽어주세요.txt` |
+| `P1-P4_basic_practice.zip` | 기초 프로젝트 1~4(3~6장) | `실습자료_읽어주세요.txt` |
 | `P5-P8_advanced_practice.zip` | 9장과 심화 프로젝트 5~8(10~13장) | `advanced/README.txt` |
 
 압축 파일 이름은 영문이지만, 안에 들어 있는 파일 이름은 교재에 안내된 이름과 같습니다. 압축을 푼 뒤에는 폴더 구조와 파일 이름을 유지하세요.

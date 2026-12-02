@@ -22,7 +22,7 @@
   {
     "test_id": "E05",
     "change": "REC02 금액을 500달러로 변경",
-    "expected": "미수 외화 잔액 초과"
+    "expected": "미결제 외화 잔액 초과"
   },
   {
     "test_id": "E06",
